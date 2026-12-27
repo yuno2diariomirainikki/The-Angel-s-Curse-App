@@ -1,0 +1,33 @@
+# Roteiro da Zona 1 (português)
+#
+# Eventos:  [inicio] = ao começar a fase | [pagina N] = ao coletar a página número N | [fim] = ao coletar a última
+# @imagem NOME   = imagem de fundo (arquivo NOME.png ou NOME.jpg em dialogues/ ou subpastas). Vale até a próxima @imagem.
+# Quem: texto    = uma fala. Quem pode ser Amanda, ???, Narrador, Sara (ou outro nome).
+# Texto entre *asteriscos* é narração; os asteriscos não aparecem na tela.
+
+[inicio]
+@imagem Amanda 1
+Amanda: Preciso destruir os 25 selos até a meia-noite.
+Amanda: Se não fizer isso, minha vida estará em risco.
+Narrador: *E assim Amanda começa sua jornada pelas sombras.*
+Narrador: W, A, S, D ou as setas do teclado para andar.
+Narrador: Z para interagir.
+Narrador: X ou pressionar duas vezes a tecla de andar para correr.
+Narrador: F para apagar a lanterna.
+Narrador: ESC para acessar o menu.
+
+# Ao coletar a primeira página a Sara surge caminhando devagar na direção da Amanda;
+# quando ela está à vista, este diálogo começa.
+[pagina 1]
+@imagem Amanda 4
+Amanda: Há quanto tempo, monstra.
+???: Juro que sua vida não passa de hoje.
+Amanda: Não pense que pode fazer o que quiser no mundo dos vivos.
+Amanda: Vou destruir os selos e pôr um fim à sua maldição.
+
+# Ao coletar todas as páginas. Depois dele começa a próxima fase (ou, se não houver, o jogo reinicia).
+[fim]
+@imagem Amanda 3
+Amanda: Finalmente...
+Narrador: *Então Amanda saiu da casa amaldiçoada.*
+Narrador: *Seu próximo destino é...*

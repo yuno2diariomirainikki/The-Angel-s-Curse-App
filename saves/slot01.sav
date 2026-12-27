@@ -1,0 +1,21 @@
+#Slender Proto - jogo salvo
+#Mon Dec 14 20:40:04 BRT 2026
+collected=0
+feetY=0.0
+firstPageIdx=0
+flashOn=true
+health=10.0
+latePending=false
+level=0
+pages=36.0,6.0;23.69728,17.975128;21.736397,-0.55041903;15.035112,5.761294;24.738201,-7.756659
+pagesUnlocked=false
+pitch=0.0
+playTime=5.636574
+px=2.3840945
+pz=0.7387947
+savedAt=1797291604483
+seen=0\:inicio
+stamina=100.0
+totalPages=5
+version=1
+yaw=1.5707964

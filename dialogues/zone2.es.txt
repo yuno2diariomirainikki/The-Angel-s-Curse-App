@@ -1,0 +1,20 @@
+# Zone 2 script (español). Same structure as zone2.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Amanda 5
+Amanda: Cuando era más joven, me encantaba lo sobrenatural.
+Amanda: Pasé buena parte de mi vida entre libros.
+Amanda: Vivía en un ciclo sin fin de estudiar y reprimirme.
+
+[fim]
+@imagem Sara Art 1
+???: Te estás quedando sin tiempo.
+???: Cuando llegue la medianoche...
+Amanda: No estudié seis años para ser derrotada hoy.
+???: Siempre actuando como si fueras la persona más inteligente.
+???: Como si fueras la protagonista de un libro.
+???: Tus actos son ridículos. Voy a disfrutar desfigurando tu hermoso rostro.
+Amanda: Buena suerte, porque pienso mandarte al más allá.
+???: Te llevaré conmigo.
+Narrador: *Entonces Amanda corrió entre la oscuridad.*
+Narrador: *Su destino era...*

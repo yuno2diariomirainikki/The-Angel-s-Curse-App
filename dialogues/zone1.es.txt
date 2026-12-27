@@ -1,0 +1,25 @@
+# Zone 1 script (español). Same structure as zone1.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Amanda 1
+Amanda: Tengo que destruir los 25 sellos antes de la medianoche.
+Amanda: Si no lo hago, mi vida estará en peligro.
+Narrador: *Y así Amanda comienza su viaje entre las sombras.*
+Narrador: W, A, S, D o las flechas del teclado para caminar.
+Narrador: Z para interactuar.
+Narrador: X o pulsar dos veces una tecla de movimiento para correr.
+Narrador: F para apagar la linterna.
+Narrador: ESC para abrir el menú.
+
+[pagina 1]
+@imagem Amanda 4
+Amanda: Cuánto tiempo, monstruo.
+???: Te juro que no pasarás de hoy.
+Amanda: No creas que puedes hacer lo que quieras en el mundo de los vivos.
+Amanda: Voy a destruir los sellos y poner fin a tu maldición.
+
+[fim]
+@imagem Amanda 3
+Amanda: Por fin...
+Narrador: *Entonces Amanda salió de la casa maldita.*
+Narrador: *Su siguiente destino es...*

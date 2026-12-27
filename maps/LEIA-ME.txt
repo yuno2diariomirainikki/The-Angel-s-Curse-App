@@ -1,0 +1,8 @@
+COLOQUE AQUI O MAPA
+
+1. Copie "Zone 1.obj" (o mapa novo, em metros) para esta pasta (maps/), ao lado de "Zone 1.mtl".
+2. Texturas: o jogo procura cada imagem pelo NOME do arquivo dentro de maps/ (e subpastas).
+   Já estão em maps/textures/ as dos objetos (vaso, cadeira, mesa, estante, armário).
+   Faltam as do chão/paredes/teto, que estavam no seu computador: copie para maps/textures/
+     Tiles 2.png, Tiles 5.png, Tiles 6.png, Tiles 9.png, Tile 7.png
+   Enquanto faltarem, essas superfícies aparecem em cinza (o menu avisa quais faltam).

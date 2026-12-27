@@ -1,0 +1,12 @@
+Efeitos sonoros do jogo (.wav). O jogo procura estes nomes exatos; se um faltar, ele só fica sem aquele som.
+
+Run_Tiles.wav / Walk_Tiles.wav     passos em concreto, em looping (Zona 1, ponte e cabana da Zona 2, cabana da Zona 3, estradas da Zona 4, chão Stone da Zona 5)
+Run_Grass.wav / Walk_Grass.wav     passos na grama, em looping (o resto)
+Signal.wav                         toca uma vez quando a 1ª barrinha do sinal acende (tecla B liga/desliga o sinal)
+Sara_Hit.wav                       a Sara acerta a Amanda
+Amanda_Damage.wav                  a Amanda leva dano (da Sara ou do fogo)
+Destroy_Seal.wav                   ao destruir um Selo
+Distant_Voice.wav, _2, _3          sussurros sorteados de 25 a 70 s
+Text_Type.wav, _2, _3              batida seca e grave do texto digitado nos diálogos (gerado pelo Claude; pode trocar)
+Image_Slide.wav                    imagem do diálogo deslizando (gerado pelo Claude; pode trocar)
+Menu_Move.wav                       som baixo (mas audível) ao trocar de opção no menu (gerado pelo Claude; pode trocar; volume em MENU_MOVE_VOL no Game.java)

@@ -1,0 +1,29 @@
+# Zone 3 script (español). Same structure as zone3.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Sara Art 2
+???: El odio me consume por tu culpa.
+???: Te admiraba, me inspiraba en ti.
+???: Eras la persona que más quería.
+???: ¿Por qué me hiciste esto, hermana?
+Amanda: ¿Hermana? Nunca fuimos ni seremos familia.
+???: No te voy a perdonar.
+???: Tendré mi venganza por esto.
+???: No vas a escapar.
+
+[fim]
+@imagem Amanda 6
+Amanda: Cuando era más joven, siempre estaba leyendo.
+Amanda: Creo que solo quería escapar de la realidad.
+Amanda: Papá no era fiel, y mamá se enteró.
+Amanda: Se separaron, y nos quedamos con mamá.
+Amanda: Me parezco tanto a él. Hasta nuestro pelo es del mismo color.
+Amanda: Quizás por eso me descuidaron.
+@imagem Amanda 7
+Narrador: *A los 8 años, Amanda siempre quería llamar la atención.*
+Amanda: ¡Mira, mamá! Saqué la nota máxima.
+Madre: Bien.
+Narrador: *Pero otra persona estorbaba sus planes.*
+???: ¡Mamá, no suspendí el examen!
+Madre: ¡Felicidades, hija! Eres muy inteligente.
+Madre: Que sepas que mamá te quiere.

@@ -1,0 +1,15 @@
+Músicas do jogo (.wav). O jogo procura estes nomes exatos; se um faltar, aquela tela fica sem música.
+(No Linux/Mac as letras maiúsculas e minúsculas importam; no Windows não.)
+
+Menu.wav                  menu inicial
+Amanda's house.wav        Zona 1
+Forest of the lost.wav    Zona 2
+Cold night.wav            Zona 3
+Desolate streets.wav      Zona 4
+Cemetery.wav              Zona 5
+credits.wav               créditos
+
+Todas tocam em looping. Ao mudar de fase (ou de tela) a música atual some em fade out e a próxima entra em fade in ao mesmo tempo
+(2,5 s). Carregar um save toca a música da fase do save. O menu de pausa, dentro do jogo, mantém a música da fase.
+Só .wav (44,1 kHz, 16 bits, estéreo é o ideal; outros formatos PCM são convertidos). Os arquivos são lidos aos poucos do disco,
+então podem ser grandes sem pesar na memória.

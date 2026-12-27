@@ -1,0 +1,27 @@
+# Roteiro da Zona 2 (português)
+#
+# Eventos:  [inicio] = ao começar a fase | [pagina N] = ao coletar a página número N | [fim] = ao coletar a última
+# @imagem NOME   = imagem de fundo (arquivo NOME.png ou NOME.jpg em dialogues/ ou subpastas). Vale até a próxima @imagem.
+# Quem: texto    = uma fala. Quem pode ser Amanda, ???, Narrador, Sara (ou outro nome).
+# Texto entre *asteriscos* é narração; os asteriscos não aparecem na tela.
+
+[inicio]
+@imagem Amanda 5
+Amanda: Quando mais jovem, eu amava o sobrenatural.
+Amanda: Gastei uma boa parte da minha vida com livros.
+Amanda: Vivia em um ciclo sem fim de estudar e reprimir.
+
+# Ao coletar a última página (a 5ª): a Sara surge à frente da Amanda, na direção em que ela olha, e este diálogo começa.
+# Depois dele começa a próxima fase (ou, se não houver, o jogo reinicia).
+[fim]
+@imagem Sara Art 1
+???: Você está ficando sem tempo.
+???: Quando a meia-noite chegar...
+Amanda: Não estudei durante seis anos para ser derrotada hoje.
+???: Sempre agindo como se fosse a pessoa mais inteligente.
+???: Como se fosse a protagonista de um livro.
+???: Suas ações são ridículas. Vou amar desfigurar seu belo rosto.
+Amanda: Boa sorte, pois pretendo te mandar pro além.
+???: Vou te levar comigo.
+Narrador: *Então Amanda correu em meio à escuridão.*
+Narrador: *Seu destino era...*

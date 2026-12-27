@@ -1,0 +1,36 @@
+# Roteiro da Zona 3 (português) - Noite fria
+#
+# Eventos:  [inicio] = ao começar a fase | [pagina N] = ao coletar a página número N | [fim] = ao coletar a última
+# @imagem NOME   = imagem de fundo (arquivo NOME.png ou NOME.jpg em dialogues/ ou subpastas). Vale até a próxima @imagem
+#                  (pode trocar no meio do diálogo).
+# Quem: texto    = uma fala. Quem pode ser Amanda, ???, Narrador, Sara, Mãe (ou outro nome).
+# Texto entre *asteriscos* é narração; os asteriscos não aparecem na tela.
+
+[inicio]
+@imagem Sara Art 2
+???: O ódio me consome por sua culpa.
+???: Eu te admirava, me inspirava em você.
+???: Você era a pessoa que eu mais amava.
+???: Por que fez isso comigo, irmã?
+Amanda: Irmã? Nós nunca fomos e nunca seremos família.
+???: Eu não irei te perdoar.
+???: Terei minha vingança por isso.
+???: Você não vai escapar.
+
+# Ao coletar a última página (a 5ª).
+[fim]
+@imagem Amanda 6
+Amanda: Quando mais jovem, eu vivia lendo.
+Amanda: Acho que apenas queria escapar da realidade.
+Amanda: Papai não era fiel, e a mamãe ficou sabendo.
+Amanda: Eles se separaram, e ficamos com a mamãe.
+Amanda: Sou tão parecida com ele. Até nosso cabelo tem a mesma cor.
+Amanda: Talvez por isso eu tenha sido negligenciada.
+@imagem Amanda 7
+Narrador: *Aos 8 anos, Amanda sempre queria chamar a atenção.*
+Amanda: Olha, mamãe! Tirei a nota máxima.
+Mãe: Certo.
+Narrador: *Mas outra pessoa atrapalhava seus planos.*
+???: Mamãe, eu não reprovei na prova!
+Mãe: Parabéns, filha! Você é tão inteligente.
+Mãe: Saiba que a mamãe te ama.

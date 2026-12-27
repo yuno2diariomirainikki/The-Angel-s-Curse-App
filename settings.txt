@@ -1,0 +1,6 @@
+lang=pt
+fullscreen=1
+brightness=100
+sfx=100
+music=100
+flicker=1

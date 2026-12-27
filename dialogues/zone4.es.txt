@@ -1,0 +1,51 @@
+# Zone 4 script (español). Same structure as zone4.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Amanda 8
+Amanda: No deberías hacer desorden, Sara.
+Sara: ¡Leí tu examen y yo también quiero ser científica!
+Amanda: Mamá me va a regañar.
+Sara: ¡No lo hará! Ni siquiera estás haciendo desorden.
+Amanda: (No, claro que lo hará.)
+Amanda: (Si detengo a Sara, hará una rabieta y mamá me regañará.)
+Amanda: (Si no hago nada, Sara lo desordenará todo.)
+Amanda: (Así, mamá también me regañará.)
+Amanda: (Si el resultado es el mismo, debo hacer lo que sea menos agotador.)
+Amanda: (¿O lo que sea más soportable?)
+Narrador: *Amanda maduró siendo todavía muy joven.*
+Narrador: *Incluso a su edad, ya conocía la malicia de los adultos.*
+@imagem Mae amanda
+Madre: ¡Sara se ha hecho daño!
+Madre: ¡Eres la hermana mayor, tenías que haberla vigilado!
+Madre: ¡Niña inútil!
+
+[fim]
+@imagem Edd 1
+Entidad: Mocosa insolente, ¿por qué me invocaste?
+Amanda: Solo quiero sentir paz, aunque sea por un segundo.
+Amanda: Si mi hermana desaparece, mi vida será mejor.
+Entidad: En el multiverso existen incontables cosas extraordinarias.
+Entidad: Una energía teje la realidad y da vida a la materia.
+Entidad: Quien descubrió esa energía la llamó Céfiro.
+Entidad: Y, a través de ella, se puede hacer cualquier cosa.
+Entidad: Yo controlo una pequeña fracción de esa energía.
+Entidad: Seré tu Dios.
+Entidad: Si me entregas tu alma, puedo ayudarte.
+Entidad: Conviértete en mi ángel y dame tu corazón.
+Amanda: Puedes llevarte mi alma o mi corazón.
+Amanda: Tengo miedo de morir.
+Amanda: Pero tengo aún más miedo de no vivir nunca.
+Entidad: Esconderé estos 25 sellos y encerraré a tu hermana en un mundo sombrío.
+Entidad: Tu odio la corromperá y la convertirá en un ser maligno.
+Entidad: Pero recuerda.
+Entidad: Las maldiciones son cuchillos de doble filo.
+Entidad: Tu hermana quedará presa, pero tú también quedarás atada a ella.
+Entidad: Tu odio la mantendrá prisionera. Entonces, cuando seas feliz...
+Entidad: Ella volverá.
+Amanda: Cuando eso ocurra, ¿qué hago?
+Entidad: Destruye los sellos antes de la medianoche.
+Entidad: Lo sentirás cuando esté a punto de volver.
+Entidad: Estos 25 sellos mantendrán a tu hermana prisionera.
+Entidad: Mientras permanezcan intactos, no podrá regresar al mundo de los vivos.
+Entidad: Pero, si logra destruirlos, quedará libre para volver.
+Entidad: Por eso, destrúyelos todos antes de que ella lo consiga.

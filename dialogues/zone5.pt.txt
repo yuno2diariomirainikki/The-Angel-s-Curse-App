@@ -1,0 +1,33 @@
+# Roteiro da Zona 5 (português) - Cemitério (fase final)
+
+[inicio]
+@imagem Amanda 12
+Amanda: Eu me esforcei sem parar e estudei até cansar!
+Amanda: Enquanto você fazia bagunça ou saía pra brincar!
+Amanda: Sabe todo aquele amor e carinho que você tinha?
+Amanda: Eu só queria um pouco!
+Amanda: Pra ser amada, eu faria tudo...
+Amanda: TUDO, TUDO, TUDO, TUDO, TUDO, TUDO!
+@imagem Sara Art 4
+Sara: Por sua culpa, eu virei comida de demônio!
+Sara: COVARDE!
+Sara: Você traiu a pessoa que mais te amava!
+Sara: Por isso, hoje...
+Sara: EU VOU TE MATAR!
+
+# Ao destruir o último Selo. Depois do diálogo sobem os créditos e o jogo volta ao menu inicial.
+[fim]
+@imagem Amanda 10
+Amanda: Seu último selo, eu irei queimar.
+Amanda: Sinta o fogo.
+Amanda: Pra ti serei...
+Amanda: O anjo caído.
+@imagem Sara Art 3
+Sara: NÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃO!
+Narrador: *Sara foi amaldiçoada e agora irá se afogar na escuridão.*
+Narrador: *Sozinha, por toda a eternidade.*
+Sara: Irmã, me perdoe.
+@imagem Amanda 11
+Amanda: Sara foi presa no final.
+Amanda: Com ela longe, agora posso ser normal.
+Amanda: Finalmente.

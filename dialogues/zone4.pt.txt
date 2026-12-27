@@ -1,0 +1,53 @@
+# Roteiro da Zona 4 (português) - Ruas desoladas
+# (formato igual ao da Zona 3; "Entidade" fala em vermelho, sem tremer)
+
+[inicio]
+@imagem Amanda 8
+Amanda: Você não devia fazer bagunça, Sara.
+Sara: Eu li sua prova e quero ser cientista também!
+Amanda: A mamãe vai brigar comigo.
+Sara: Não vai! Você nem está fazendo bagunça.
+Amanda: (Não, ela vai sim.)
+Amanda: (Se eu parar a Sara, ela vai fazer birra e a mamãe vai brigar comigo.)
+Amanda: (Se eu não fizer nada, a Sara vai bagunçar tudo.)
+Amanda: (Assim, a mamãe também vai brigar comigo.)
+Amanda: (Se o resultado for o mesmo, devo fazer o que será menos cansativo.)
+Amanda: (Ou o que é mais suportável?)
+Narrador: *Amanda amadureceu ainda muito jovem.*
+Narrador: *Mesmo na sua idade, ela já tinha noção da malícia dos adultos.*
+@imagem Mae amanda
+Mãe: A Sara se machucou!
+Mãe: Você é a irmã mais velha, devia ter vigiado ela!
+Mãe: Garota inútil!
+
+# Ao coletar a última página (o 5º Selo).
+[fim]
+@imagem Edd 1
+Entidade: Pirralha insolente, por que me invocou?
+Amanda: Eu só quero me sentir pelo menos um segundo em paz.
+Amanda: Se minha irmã desaparecer, minha vida será melhor.
+Entidade: No multiverso, existem incontáveis coisas extraordinárias.
+Entidade: Uma energia tece a realidade e dá vida à matéria.
+Entidade: Quem descobriu essa energia a nomeou Zéfiro.
+Entidade: E, através dela, é possível fazer qualquer coisa.
+Entidade: Eu controlo uma pequena fração dessa energia.
+Entidade: Eu serei seu Deus.
+Entidade: Se você me der sua alma, posso te ajudar.
+Entidade: Torne-se meu anjo e me dê seu coração.
+Amanda: Você pode levar minha alma ou meu coração.
+Amanda: Eu tenho medo de morrer.
+Amanda: Mas tenho mais medo ainda de nunca viver.
+Entidade: Vou esconder esses 25 selos e aprisionar sua irmã em um mundo sombrio.
+Entidade: Ela será corrompida pelo seu ódio e transformada em um ser maligno.
+Entidade: Mas lembre-se.
+Entidade: Maldições são facas de dois gumes.
+Entidade: Sua irmã será presa, mas você também estará presa a ela.
+Entidade: Seu ódio a manterá aprisionada. Então, quando você for feliz...
+Entidade: Ela vai voltar.
+Amanda: Quando isso acontecer, o que eu faço?
+Entidade: Destrua os selos antes da meia-noite.
+Entidade: Você vai sentir quando ela estiver prestes a voltar.
+Entidade: Esses 25 selos manterão sua irmã aprisionada.
+Entidade: Enquanto permanecerem intactos, ela não poderá retornar ao mundo dos vivos.
+Entidade: Mas, se ela conseguir destruí-los, estará livre para voltar.
+Entidade: Portanto, destrua todos antes que ela consiga.

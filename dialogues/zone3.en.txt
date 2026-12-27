@@ -1,0 +1,29 @@
+# Zone 3 script (English). Same structure as zone3.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Sara Art 2
+???: The hatred consumes me, and it's your fault.
+???: I admired you. You were my inspiration.
+???: You were the person I loved the most.
+???: Why did you do this to me, sister?
+Amanda: Sister? We never were and never will be family.
+???: I will not forgive you.
+???: I will have my revenge for this.
+???: You won't escape.
+
+[fim]
+@imagem Amanda 6
+Amanda: When I was younger, I was always reading.
+Amanda: I think I just wanted to escape from reality.
+Amanda: Dad wasn't faithful, and Mom found out.
+Amanda: They separated, and we stayed with Mom.
+Amanda: I look so much like him. Even our hair is the same color.
+Amanda: Maybe that's why I was neglected.
+@imagem Amanda 7
+Narrator: *At 8 years old, Amanda always wanted attention.*
+Amanda: Look, Mom! I got the top grade.
+Mother: Okay.
+Narrator: *But someone else got in the way of her plans.*
+???: Mom, I didn't fail the test!
+Mother: Congratulations, sweetheart! You're so smart.
+Mother: Know that Mommy loves you.

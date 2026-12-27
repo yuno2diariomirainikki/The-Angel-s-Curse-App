@@ -1,0 +1,25 @@
+# Zone 1 script (English). Same structure as zone1.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Amanda 1
+Amanda: I have to destroy the 25 seals before midnight.
+Amanda: If I don't, my life will be in danger.
+Narrator: *And so Amanda begins her journey through the shadows.*
+Narrator: W, A, S, D or the arrow keys to walk.
+Narrator: Z to interact.
+Narrator: X or double-tap a movement key to run.
+Narrator: F to turn the flashlight off.
+Narrator: ESC to open the menu.
+
+[pagina 1]
+@imagem Amanda 4
+Amanda: It's been a long time, monster.
+???: I swear you won't live past today.
+Amanda: Don't think you can do whatever you want in the world of the living.
+Amanda: I'll destroy the seals and put an end to your curse.
+
+[fim]
+@imagem Amanda 3
+Amanda: Finally...
+Narrator: *Then Amanda left the cursed house.*
+Narrator: *Her next destination is...*

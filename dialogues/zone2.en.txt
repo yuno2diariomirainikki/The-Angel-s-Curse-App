@@ -1,0 +1,20 @@
+# Zone 2 script (English). Same structure as zone2.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Amanda 5
+Amanda: When I was younger, I loved the supernatural.
+Amanda: I spent a good part of my life buried in books.
+Amanda: I lived in an endless cycle of studying and holding myself back.
+
+[fim]
+@imagem Sara Art 1
+???: You're running out of time.
+???: When midnight comes...
+Amanda: I didn't study for six years to be defeated today.
+???: Always acting like you're the smartest person in the room.
+???: Like you're the protagonist of a book.
+???: Your actions are ridiculous. I'm going to love disfiguring that pretty face of yours.
+Amanda: Good luck. I plan to send you to the other side.
+???: I'll take you with me.
+Narrator: *Then Amanda ran into the darkness.*
+Narrator: *Her destination was...*

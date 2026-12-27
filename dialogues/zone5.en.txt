@@ -1,0 +1,32 @@
+# Zone 5 script (English). Same structure as zone5.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Amanda 12
+Amanda: I pushed myself relentlessly and studied until I was exhausted!
+Amanda: While you made a mess or went out to play!
+Amanda: You know all that love and affection you had?
+Amanda: I only wanted a little!
+Amanda: To be loved, I would do anything...
+Amanda: ANYTHING, ANYTHING, ANYTHING, ANYTHING, ANYTHING, ANYTHING!
+@imagem Sara Art 4
+Sara: Because of you, I became a demon's meal!
+Sara: COWARD!
+Sara: You betrayed the person who loved you most!
+Sara: That's why, today...
+Sara: I'M GOING TO KILL YOU!
+
+[fim]
+@imagem Amanda 10
+Amanda: Your last seal, I will burn.
+Amanda: Feel the fire.
+Amanda: For you, I will be...
+Amanda: The fallen angel.
+@imagem Sara Art 3
+Sara: NOOOOOOOOOOOOOOO!
+Narrator: *Sara was cursed and will now drown in darkness.*
+Narrator: *Alone, for all eternity.*
+Sara: Sister, forgive me.
+@imagem Amanda 11
+Amanda: Sara was locked away in the end.
+Amanda: With her gone, I can finally be normal.
+Amanda: Finally.

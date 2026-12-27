@@ -1,0 +1,14 @@
+DIÁLOGOS (estilo visual novel)
+
+Roteiro:   dialogues/<id da fase>.pt.txt   (a Zona 1 usa "zone1")  -> zone1.pt.txt
+           (para inglês, crie zone1.en.txt; sem ele o jogo usa o português)
+Imagens:   coloque aqui (ou em subpastas) com o nome usado em @imagem. Exemplos:
+             Amanda 1.png   Amanda 3.png   Amanda 4.png
+           Formatos: png, jpg, bmp. Imagens 16:9 ou quadradas: elas são centralizadas
+           e ajustadas ao tamanho da janela sem cortar nem esticar.
+           Se uma imagem faltar, aparece um fundo escuro com o nome dela.
+
+Controles no diálogo: Z, Enter, Espaço ou clique = avançar (completa a fala; de novo, passa para a próxima). Esc = menu.
+
+
+IDIOMAS: cada fase tem zoneN.pt.txt, zoneN.en.txt, zoneN.es.txt e zoneN.ja.txt. Mantenha os mesmos [eventos], @imagem e a mesma ordem de falas nos quatro. O nome do falante pode estar traduzido (Narrator, Narrador, ナレーター...); o jogo reconhece o papel em qualquer idioma.

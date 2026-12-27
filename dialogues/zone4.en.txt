@@ -1,0 +1,51 @@
+# Zone 4 script (English). Same structure as zone4.pt.txt: events, @imagem lines and order must match.
+
+[inicio]
+@imagem Amanda 8
+Amanda: You shouldn't make a mess, Sara.
+Sara: I read your test and I want to be a scientist too!
+Amanda: Mom is going to scold me.
+Sara: She won't! You're not even making a mess.
+Amanda: (No, she will.)
+Amanda: (If I stop Sara, she'll throw a tantrum and Mom will scold me.)
+Amanda: (If I do nothing, Sara will make a mess of everything.)
+Amanda: (Either way, Mom will scold me too.)
+Amanda: (If the result is the same, I should do whatever is less tiring.)
+Amanda: (Or whatever is more bearable?)
+Narrator: *Amanda matured at a very young age.*
+Narrator: *Even at her age, she already understood the malice of adults.*
+@imagem Mae amanda
+Mother: Sara got hurt!
+Mother: You're the older sister, you should have watched her!
+Mother: Useless girl!
+
+[fim]
+@imagem Edd 1
+Entity: Insolent brat, why did you summon me?
+Amanda: I just want to feel at peace, even for one second.
+Amanda: If my sister disappears, my life will be better.
+Entity: In the multiverse, there are countless extraordinary things.
+Entity: An energy weaves reality and gives life to matter.
+Entity: Whoever discovered this energy named it Zephyr.
+Entity: And through it, anything is possible.
+Entity: I control a small fraction of that energy.
+Entity: I will be your God.
+Entity: If you give me your soul, I can help you.
+Entity: Become my angel and give me your heart.
+Amanda: You can take my soul or my heart.
+Amanda: I'm afraid of dying.
+Amanda: But I'm even more afraid of never living.
+Entity: I will hide these 25 seals and imprison your sister in a dark world.
+Entity: She will be corrupted by your hatred and turned into an evil being.
+Entity: But remember.
+Entity: Curses are double-edged knives.
+Entity: Your sister will be imprisoned, but you will also be bound to her.
+Entity: Your hatred will keep her imprisoned. Then, when you are happy...
+Entity: She will return.
+Amanda: When that happens, what do I do?
+Entity: Destroy the seals before midnight.
+Entity: You will feel it when she is about to return.
+Entity: These 25 seals will keep your sister imprisoned.
+Entity: As long as they remain intact, she cannot return to the world of the living.
+Entity: But if she manages to destroy them, she will be free to return.
+Entity: So destroy them all before she can.
